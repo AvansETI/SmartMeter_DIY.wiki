@@ -1,4 +1,4 @@
-Welkom op de DIY Dutch Smartmeter wiki !
+# Welkom op de DIY Dutch Smartmeter wiki !
 
 Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Breda is een goedkoop en eenvoudig do-it-yourself (DIY) elektronica kit ontwikkeld waarmee een slimme energiemeter kan worden uitgelezen. Deze kit bestaat uit een eenvoudig printplaatje, een minicomputer en wat losse componenten. Het in elkaar solderen en thuis aansluiten op de slimme meter is relatief eenvoudig. 
 
@@ -6,7 +6,7 @@ Het idee is dat de informatie uit alle aangesloten slimme meters verzameld wordt
 
 Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment.
 
-Hoe werkt het?
+## Hoe werkt het?
 
 Het printplaatje is niets anders dan een interface die aangesloten wordt op de datapoort van een slimme meter. Deze poort heet ook wel de P1 poort. De minicomputer op het printplaatje zet P1 poort informatie om naar een internetprotocol. Bij Avans Hogeschool wordt deze informatie in een database opgeslagen. De minicomputer is met het internet verbonden via de draadloze WiFi thuis.
 Het printplaatje wordt gevoed met een standaard telefoonoplader. Het printplaatje wordt op de slimme meter aangesloten met een kabeltje die bijgesloten. 
