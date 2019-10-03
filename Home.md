@@ -1,4 +1,4 @@
-# Welkom op de DIY Dutch Smartmeter wiki !
+# Welkom op de DIY Dutch Smart-Meter wiki !
 
 Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Breda is een goedkoop en eenvoudig do-it-yourself (DIY) elektronica kit ontwikkeld waarmee een slimme energiemeter kan worden uitgelezen. Deze kit bestaat uit een eenvoudig printplaatje, een minicomputer en wat losse componenten. Het in elkaar solderen en thuis aansluiten op de slimme meter is relatief eenvoudig. 
 
