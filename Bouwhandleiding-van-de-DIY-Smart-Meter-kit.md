@@ -33,14 +33,23 @@ Monteer en soldeer de drukknop. Op het printplaatje zijn deze aangegeven met SW1
 
 ![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/6.png?raw=true)
 
-Stap 7: De kleurenled
+### Stap 7: De kleurenled
 Monteer en soldeer de Kleurenled. Op het printplaatje zijn deze aangegeven met D3. De montagerichting is van belang, het langste pootje moet in gaatje naast het vierkante gaatje. Zie ook onderstaande foto.
 
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/7.png?raw=true)
 
-Stap 8: De P1 connector
-Monteer en soldeer de P1 connector. DIt kan niet missen, druk de connector goed aan voordat je gaat solderen. ZIe ook onderstaande foto
+### Stap 8: De P1 connector
+Monteer en soldeer de P1 connector. DIt kan niet missen, druk de connector goed aan voordat je gaat solderen. Zie ook onderstaande foto
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/8.png?raw=true)
 
 Stap 9: Soldeer de minicomputer
+Monteer soldeer de pennenstrip aan de minicomputer en daarna aan het printplaatje. Dit is wel een secuur werkje. Let op de montagerichting! Zie ook onderstaande afbeelding
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/9.png?raw=true)
+
+
+
 
 ## Het testen
 
