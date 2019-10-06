@@ -1,4 +1,12 @@
-Stap 1: Verzamel alle benodigde onderdelen, zie onderstaande foto
+De DIY Smart Meter kit is in 10 stappen te bouwen. Je hebt een soldeerstation nodig, een buig- en kniptang en een beetje handigheid. Vraag begeleiding als iets niet duidelijk is. 
+
+Succes
+
+## Het bouwen
+
+### Stap 1: Verzamel alle benodigde onderdelen, zie onderstaande foto.
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/1.png?raw=true)
 
 Stap 2: De 3 weerstanden van 100 Ohm
 Monteer en soldeer de 3 weerstanden van 100 Ohm. Op het printplaatje zijn deze aangegeven met R6, R7 en R8
@@ -27,4 +35,6 @@ Monteer en soldeer de P1 connector. DIt kan niet missen, druk de connector goed 
 
 Stap 9: Soldeer de minicomputer
 
-Stap 10: klaar ... en testen maar ...
+## Het testen
+
+Kijk nogmaals goed of alle soldeerverbindingen goed zijn gesoldeerd. Controleer ook nog even alle componenten (zitten ze goed om?) Ben je ervan overtuigd dat alles goed is gemonteerd sluit dan de 5 Volt adapter aan op de minicomputer. De kleurenled moet gaan branden (blauw) op dezelfde manier als in onderstaande videoclip.
