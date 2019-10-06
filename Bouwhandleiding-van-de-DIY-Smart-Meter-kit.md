@@ -23,13 +23,13 @@ Monteer en soldeer de 2 dioden (typenummmer 1N4148). Op het printplaatje zijn de
 
 ![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/4.png?raw=true)
 
-### Stap 5: De drukknop.
-Monteer en soldeer de drukknop. Op het printplaatje zijn deze aangegeven met SW1. De montagerichting is van belang, het drukknopje past er maar op 1 manier in. Zie ook onderstaande foto.
-
-![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/6.png?raw=true)
-
-### Stap 6: De 2 transistoren
+### Stap 5: De 2 transistoren
 Monteer en soldeer de 2 transistoren (typenummmer BC547). Op het printplaatje zijn deze aangegeven met Q1 en Q2. De montagerichting is van belang, let op de bolling en het platte vlakje !
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/5.png?raw=true)
+
+### Stap 6: De drukknop.
+Monteer en soldeer de drukknop. Op het printplaatje zijn deze aangegeven met SW1. De montagerichting is van belang, het drukknopje past er maar op 1 manier in. Zie ook onderstaande foto.
 
 ![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/6.png?raw=true)
 
