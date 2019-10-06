@@ -1,4 +1,4 @@
-De DIY Smart Meter kit is in 10 stappen te bouwen. Je hebt een soldeerstation nodig, een buig- en kniptang en een beetje handigheid. Vraag begeleiding als iets niet duidelijk is. 
+De DIY Smart Meter kit is in enkele eenvoudige stappen in elkaar te zetten. Je hebt een soldeerstation nodig, een buig- en kniptang en een beetje handigheid. Vraag begeleiding als iets niet duidelijk is. 
 
 Succes
 
