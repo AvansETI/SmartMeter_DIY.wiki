@@ -6,10 +6,12 @@ Succes
 
 ### Stap 1: Verzamel alle benodigde onderdelen, zie onderstaande foto.
 
-![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/1.png?raw=true)
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/1.png?raw=true)
 
-Stap 2: De 3 weerstanden van 100 Ohm
-Monteer en soldeer de 3 weerstanden van 100 Ohm. Op het printplaatje zijn deze aangegeven met R6, R7 en R8
+### Stap 2: De 3 weerstanden van 100 Ohm
+Monteer en soldeer de 3 weerstanden van 100 Ohm. Op het printplaatje zijn deze aangegeven met R6, R7 en R8, zie onderstaande foto.
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/2.png?raw=true)
 
 Stap 3: De 5 weerstanden van 1000 Ohm
 Monteer en soldeer de 5 weerstanden van 1000 Ohm. Op het printplaatje zijn deze aangegeven met R1 t/m R4 en R9
