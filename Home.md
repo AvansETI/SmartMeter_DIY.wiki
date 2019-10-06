@@ -4,7 +4,7 @@ Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Bred
 
 Het idee is dat de informatie uit alle aangesloten slimme meters verzameld wordt. Deze informatie is openbaar en kan worden gebruikt in onderzoek en onderzoek. **Belangrijk om te vermelden is dat de verzamelde informatie heel moeilijk herleidbaar is tot personen en/of locaties, hierover later meer.**
 
-Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment. Voor de [Bouwhandleiding](https://github.com/AvansETI/SmartMeter_DIY/wiki/Bouwhandleiding-van-de-DIY-Smart-Meter-kit)klik hier.
+Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment. Voor de [bouwhandleiding](https://github.com/AvansETI/SmartMeter_DIY/wiki/Bouwhandleiding-van-de-DIY-Smart-Meter-kit) klik hier.
 
 ## Hoe werkt het?
 
