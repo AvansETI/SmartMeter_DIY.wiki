@@ -14,6 +14,30 @@ Het printplaatje wordt gevoed met een standaard telefoonoplader. Het printplaatj
 
 De informatie uit de P1 poort bevat informatie over het elektriciteit- en (meestal) aardgasverbruik. Oudere meters verversen deze infomatie elke 10 seconden, recentere meters elke seconde. Het printplaatje beperkt dit tot 1 bericht per 30 seconden. Per dag wordt ongeveer 2.5 Mbyte aan data verstuurd, dit is te vergelijken met een lage resolutie foto of een mp3 song.
 
-#Welke informatie wordt verzonden
+## Welke informatie wordt verzonden
+
+Elke minicomputer heeft een uniek nummer (Avans noemt dit _signature_), Avans kan en wil dit nummer niet (vooraf) weten! De informatie uit jouw slimme meter is van jou maar door deze te delen kunnen we slimme toepassingen verzinnen. De informatie uit de slimme meter wordt samengevoegd met het unieke nummer en verstuurd naar de Avans database. De verzonden informatie ziet er als volgt uit:
+
+`{`
+	`"datagram": {`
+		`"p1": "/XMX5LGBBFG1012471273\r\n......0S)(03756.881*m3)\r\n!05FD\r\n",`
+		`"s1": {`
+			`"unit": "W",`
+			`"value": 0`
+		`},`
+		`"signature": "00000000d926eb43",`
+		`"s0": {`
+			`"unit": "W",`
+			`"value": 0`
+		`}`
+	`}`
+`}`
+
+
+
+
+
+
+
 
 
