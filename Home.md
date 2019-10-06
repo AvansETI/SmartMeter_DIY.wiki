@@ -10,8 +10,10 @@ Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment.
 
 Het printplaatje is niets anders dan een interface die aangesloten wordt op de datapoort van een slimme meter. Deze poort heet ook wel de P1 poort. De minicomputer op het printplaatje zet P1 poort informatie om naar een internetprotocol. Bij Avans Hogeschool wordt deze informatie in een database opgeslagen. De minicomputer is met het internet verbonden via de draadloze WiFi thuis.
 
-Het printplaatje wordt gevoed met een standaard telefoonoplader. Het printplaatje wordt op de slimme meter aangesloten met een kabeltje die bijgesloten. 
+Het printplaatje wordt gevoed met een standaard telefoonoplader. Het printplaatje wordt op de slimme meter aangesloten met een standaard (ouderwetse) vaste-telefoon-kabeltje. 
 
 De informatie uit de P1 poort bevat informatie over het elektriciteit- en (meestal) aardgasverbruik. Oudere meters verversen deze infomatie elke 10 seconden, recentere meters elke seconde. Het printplaatje beperkt dit tot 1 bericht per 30 seconden. Per dag wordt ongeveer 2.5 Mbyte aan data verstuurd, dit is te vergelijken met een lage resolutie foto of een mp3 song.
+
+#Welke informatie wordt verzonden
 
 
