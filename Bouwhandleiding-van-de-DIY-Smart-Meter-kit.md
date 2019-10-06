@@ -1,0 +1,30 @@
+Stap 1: Verzamel alle benodigde onderdelen, zie onderstaande foto
+
+Stap 2: De 3 weerstanden van 100 Ohm
+Monteer en soldeer de 3 weerstanden van 100 Ohm. Op het printplaatje zijn deze aangegeven met R6, R7 en R8
+
+Stap 3: De 5 weerstanden van 1000 Ohm
+Monteer en soldeer de 5 weerstanden van 1000 Ohm. Op het printplaatje zijn deze aangegeven met R1 t/m R4 en R9
+
+
+Stap 4: De 2 dioden
+Monteer en soldeer de 2 dioden (typenummmer 1N4148). Op het printplaatje zijn deze aangegeven met D1 en D2. De montagerichting is van belang, let op het streepje !
+
+
+Stap 5: De 2 transistoren
+Monteer en soldeer de 2 transistoren (typenummmer BC547). Op het printplaatje zijn deze aangegeven met Q1 en Q2. De montagerichting is van belang, let op de bolling en het platte vlakje !
+
+Stap 6: De drukknop.
+Monteer en soldeer de drukknop. Op het printplaatje zijn deze aangegeven met SW1. De montagerichting is van belang, het drukknopje past er maar op 1 manier in. Zie ook onderstaande foto.
+
+
+Stap 7: De kleurenled
+Monteer en soldeer de Kleurenled. Op het printplaatje zijn deze aangegeven met D3. De montagerichting is van belang, het langste pootje moet in gaatje naast het vierkante gaatje. Zie ook onderstaande foto.
+
+
+Stap 8: De P1 connector
+Monteer en soldeer de P1 connector. DIt kan niet missen, druk de connector goed aan voordat je gaat solderen. ZIe ook onderstaande foto
+
+Stap 9: Soldeer de minicomputer
+
+Stap 10: klaar ... en testen maar ...
