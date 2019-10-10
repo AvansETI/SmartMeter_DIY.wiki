@@ -1,5 +1,7 @@
 De DIY Smart Meter kit is in enkele eenvoudige stappen in elkaar te zetten. Je hebt een soldeerstation nodig, een buig- en kniptang en een beetje handigheid. Vraag begeleiding als iets niet duidelijk is. 
 
+Zie onderstaande foto voor het uiteindelijke resultaat:
+
 Succes
 
 ## Het bouwen
@@ -53,4 +55,8 @@ Monteer soldeer de pennenstrip aan de minicomputer en daarna aan het printplaatj
 
 ## Het testen
 
-Kijk nogmaals goed of alle soldeerverbindingen goed zijn gesoldeerd. Controleer ook nog even alle componenten (zitten ze goed om?) Ben je ervan overtuigd dat alles goed is gemonteerd sluit dan de 5 Volt adapter aan op de minicomputer. De kleurenled moet gaan branden (blauw) op dezelfde manier als in onderstaande videoclip.
+Kijk nogmaals goed of alle soldeerverbindingen goed zijn gesoldeerd. Controleer ook nog even alle componenten (zitten ze goed om?) Ben je ervan overtuigd dat alles goed is gemonteerd, sluit dan de 5 Volt adapter aan op de minicomputer. Spannend ... de led gaat snel (blauw) knipperen ... dan lijkt alles goed gesoldeerd ;)
+
+Er zijn nu twee mogelijkheden: blijft de led blauw? Dan moet je via je mobiele telefoon het printplaatje koppen aan je Wifi thuis. Wordt de led groen dan is alles ok hoef je niets meer te doen.
+
+
