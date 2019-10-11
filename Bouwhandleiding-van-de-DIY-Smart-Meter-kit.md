@@ -48,7 +48,7 @@ Monteer en soldeer de P1 connector. DIt kan niet missen, druk de connector goed 
 ### Stap 9: Soldeer de minicomputer
 Monteer soldeer de pennenstrip aan de minicomputer en daarna aan het printplaatje. Dit is wel een secuur werkje. Let op de montagerichting! Zie ook onderstaande afbeelding
 
-![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/9.png?raw=true)
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Doc/bouwhandleiding/9a.png?raw=true)
 
 
 
