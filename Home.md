@@ -1,8 +1,8 @@
 # Welkom op de DIY Dutch Smart-Meter wiki !
 
-Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Breda is een goedkoop en eenvoudig do-it-yourself (DIY) elektronica kit ontwikkeld waarmee een slimme energiemeter kan worden uitgelezen. Deze kit bestaat uit een eenvoudig printplaatje, een minicomputer en wat losse componenten. Het in elkaar solderen en thuis aansluiten op de slimme meter is relatief eenvoudig. 
+Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Breda is een goedkope en makkelijk in elkaar te zetten do-it-yourself (DIY) kit(je) ontwikkeld waarmee de slimme energiemeter thuis kan worden uitgelezen. Het kitje bestaat uit een printplaat, een minicomputer en wat losse elektronica componenten. Het in elkaar solderen, configureren en thuis aansluiten op de slimme meter is een eenvoudige klus.
 
-Het idee is dat de informatie uit alle aangesloten slimme meters verzameld wordt. Deze informatie is openbaar en kan worden gebruikt in onderzoek en onderwijs. **Belangrijk om te vermelden is dat de verzamelde informatie heel moeilijk herleidbaar is tot personen en/of locaties, hierover later meer.**
+Het doel van dit alles is informatie uit veel aangesloten slimme meters te verzamelen. Deze informatie kan dan worden gebruikt in onderzoek en onderwijs. **Alle verzamelde informatie is heel, heel moeilijk herleidbaar tot personen en/of locaties, hierover later meer**. Alle verzamelde informatie is openbaar.
 
 Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment. Voor de [bouwhandleiding](https://github.com/AvansETI/SmartMeter_DIY/wiki/Bouwhandleiding-van-de-DIY-Smart-Meter-kit) klik [hier](https://github.com/AvansETI/SmartMeter_DIY/wiki/Bouwhandleiding-van-de-DIY-Smart-Meter-kit).
 
@@ -16,7 +16,7 @@ De informatie uit de P1 poort bevat informatie over het elektriciteit- en (meest
 
 ## Welke informatie wordt verzonden
 
-Elke minicomputer heeft een uniek nummer (Avans noemt dit _signature_), Avans kan en wil dit nummer niet (vooraf) weten! De informatie uit jouw slimme meter is van jou maar door deze te delen kunnen we slimme toepassingen verzinnen. De informatie uit de slimme meter wordt samengevoegd met het unieke nummer en verstuurd naar de Avans database. De verzonden informatie ziet er als volgt uit:
+Elke minicomputer heeft een uniek nummer (Avans noemt dit _signature_), Avans kan en wil dit nummer niet (vooraf) weten! De informatie uit jouw slimme meter is van jou maar door deze te delen kunnen studenten aan slimme toepassingen werken. De informatie uit de slimme meter wordt samengevoegd met het unieke nummer en verstuurd naar de Avans database. De verzonden informatie ziet er als volgt uit:
 
 `{`
 	`"datagram": {`
