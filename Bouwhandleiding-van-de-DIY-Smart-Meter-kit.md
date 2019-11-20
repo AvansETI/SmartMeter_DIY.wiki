@@ -59,4 +59,6 @@ Kijk nogmaals goed of alle soldeerverbindingen goed zijn gesoldeerd. Controleer 
 
 Er zijn nu twee mogelijkheden: blijft de led blauw? Dan moet je via je mobiele telefoon het printplaatje koppelen aan je Wifi thuis. Wordt de led groen dan is alles ok hoef je niets meer te doen. 
 
+[ VIDEO TOEVOEGEN ]
+
 
