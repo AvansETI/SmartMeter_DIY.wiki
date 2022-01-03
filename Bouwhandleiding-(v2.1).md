@@ -128,17 +128,19 @@ __figuur 12b: Solderen header op de printplaat.__
 __figuur 13: Solderen van de connectoren voor de kabel.__
 
 # Stap 14: Solderen van de header op de minicomputer
+Om de minicomputer op de SmartMeter printplaat te kunnen plaatsen, dient de (male) header aan de onderkant van deze minicomputer gesoldeerd te worden. Zie in de figuur welke headers gesoldeerd moeten worden. *Let op:* Deze pinnen worden aan de onderkant geplaatst. Je soldeert deze pinnen aan de bovenkant vast. Zie de plaatjes voor meer informatie.
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_39.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_39.png?raw=true" height="150px"/>
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_40.png?raw=true" height="300px"/>
+__figuur 14a: Welke header type waar geplaatst moet worden op de minicomputer.__
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_41.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_40.png?raw=true" height="300px"/><img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_41.png?raw=true" height="300px"/>
 
-__figuur 14: __
+__figure 14b: Aan de bovenkant worden de pinnen vast gesoldeerd. Doe dit heel voorzichtig! Het rechter plaatje laat de onderkant zien.__
 
-# Stap 15: Solderen 1000 Ohm weerstanden
+# Stap 15: Plaatse de minicomputer op de printplaat
+*Let op:* Plaats de minicomputer zoals weergegeven in de figuur.
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_42.png?raw=true" height="300px"/>
 
-__figuur 15: __
+__figuur 15: Geplaatste minicomputer op de SmartMeter printplaat.__
