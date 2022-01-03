@@ -138,7 +138,7 @@ __figuur 14a: Welke header type waar geplaatst moet worden op de minicomputer.__
 
 __figure 14b: Aan de bovenkant worden de pinnen vast gesoldeerd. Doe dit heel voorzichtig! Het rechter plaatje laat de onderkant zien.__
 
-# Stap 15: Plaatsen de minicomputer op de printplaat
+# Stap 15: Plaatsen minicomputer op de printplaat
 *Let op:* Plaats de minicomputer zoals weergegeven in de figuur.
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_43.png?raw=true" height="300px"/>
