@@ -1,1 +1,3 @@
-# Bouwhandleiding van de DIY SmartMeter versie 2.1
+# Bouwhandleiding DIY SmartMeter versie 2.1
+
+![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/Step_1.png?raw=true)
