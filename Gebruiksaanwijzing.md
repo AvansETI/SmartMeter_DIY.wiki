@@ -4,7 +4,7 @@ Deze wijst zich bijna vanzelf: de kit sluit je aan op een telefoonadapter (USB-m
 
 Dit alles in een plaatje: ![](https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/handleiding.png)
 
-### Instellen van de Wifi
+## Instellen van de Wifi
 
 Als de led blauw bijft moet je nog Wifi gegevens instellen. Dit gaat het makkelijkst met een mobiele telefoon. Ga naar instellingen / Wifi en verbindt met <AP naam>. Direct daarna krijg je de volgende webpagina:
 
