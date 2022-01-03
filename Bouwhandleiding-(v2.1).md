@@ -34,8 +34,15 @@ __figuur 2: Componenten uit het zakje.__
 
 | Minicomputer  | Kabel | 100 Ohm weerstanden | 1000 Ohm weerstanden |
 | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_08.png?raw=true" width="75px"/> |
+| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_08.png?raw=true" width="60px"/> |
 
+| Diodes | Connectoren| Transistoren | Drukknop |
+| ------------- | ------------- | ------------- | ------------- |
+| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_09.png?raw=true" width="50px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_10.png?raw=true" width="100px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_11.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_12.png?raw=true" width="60px"/> |
+
+| Jumper + pin header | full color led | SmartMeter Printplaat |
+| ------------- | ------------- | ------------- |
+| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_13.png?raw=true" width="50px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_14.png?raw=true" width="100px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_15.png?raw=true" width="50px"/> |
 
 # Stap 3: Controleer SmartMeter printplaat
 Bekijk de SmartMeter printplaat. Rechtsonder in de hoek kan je de versie vinden. Deze bouwhandleiding is geschreven voor de versie 2.1. Als je die terugvindt op de printplaat, dan zit je goed!
