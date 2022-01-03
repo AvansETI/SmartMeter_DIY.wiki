@@ -1,4 +1,4 @@
-Gefeliciteerd met jouw eigen SmartMeter DIY kit. Deze mag je helemaal zelf in elkaar zetten. Als het goed is, heb je op dit moment een doorzichtig zakje met elektrische componenten erin. Als je het zakje tegen het licht houdt, dan kan je de componenten zien zitten.
+Gefeliciteerd met jouw eigen SmartMeter DIY kit. Deze mag je helemaal zelf in elkaar zetten. Als het goed is, heb je op dit moment een doorzichtig zakje met elektrische componenten erin. Als je het zakje tegen het licht houdt, dan kan je de componenten zien zitten. Dit is een vrij uitgebreide handleiding om te door elke stap te begeleiden. Mocht je meer ervaren zijn, dan mag je natuurlijk stappen overslaan.
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_01.png?raw=true" height="300px"/>
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_02.png?raw=true" height="300px"/>
@@ -34,7 +34,7 @@ __figuur 2: Componenten uit het zakje.__
 
 | Minicomputer  | Kabel | 100 Ohm weerstanden | 1000 Ohm weerstanden |
 | ------------- | ------------- | ------------- | ------------- |
-| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_08.png?raw=true" height="300px"/> |
+| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_08.png?raw=true" height="75px"/> |
 
 
 # Stap 3: Controleer SmartMeter printplaat
