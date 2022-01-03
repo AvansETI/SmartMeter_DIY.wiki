@@ -13,8 +13,12 @@ Om de SmartMeter print te kunnen bouwen, heb je het volgende nodig:
 
 Mocht je nog niet ervaren zijn in het solderen, dan kan je altijd youtube raadplegen, bijvoorbeeld https://www.youtube.com/watch?v=AqvHogekDI4&t=27s.
 
-# Stap 2: 
+# Stap 2: Controleer de componenten
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_03.png?raw=true" height="300px"/>
+
+__ figuur 2: Componenten uit het zakje.
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_04.png?raw=true" height="300px"/>
 
 
