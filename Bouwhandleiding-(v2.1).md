@@ -36,7 +36,7 @@ __figuur 2: Componenten uit het zakje.__
 | ------------- | ------------- | ------------- | ------------- |
 | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_08.png?raw=true" width="60px"/> |
 
-| Diodes | Connectoren| Transistoren | Drukknop ||Jumper + pin header | full color led |
+| Diodes | Connectoren| Transistoren | Drukknop |Jumper + pin header | full color led |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_09.png?raw=true" width="50px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_10.png?raw=true" width="100px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_11.png?raw=true" width="50px"/> | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_12.png?raw=true" width="60px"/> |<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_13.png?raw=true" width="75px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_14.png?raw=true" width="50px"/> |
 
