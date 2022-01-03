@@ -32,6 +32,8 @@ Wanneer je het zakje voorzichtig openmaakt, kom je de volgende componenten tegen
 
 __figuur 2: Componenten uit het zakje.__
 
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 # Stap 3: Controleer SmartMeter printplaat
@@ -41,8 +43,9 @@ Bekijk de SmartMeter printplaat. Rechtsonder in de hoek kan je de versie vinden.
 
 __figuur 3: SmartMeter printplaat.__
 
-
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" height="300px"/>
+
+
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" height="300px"/>
 
