@@ -148,16 +148,16 @@ __figuur 15: Geplaatste minicomputer op de SmartMeter printplaat.__
 # Stap 16: Plaats de jumper
 De jumper is bedoeld voor de nieuwere SmartMeters. Nieuwe meters kunnen namelijk de printplaat voorzien van energie. Dan is er geen mini-USB adapter nodig. __Op het moment dat de jumper geplaatst wordt, dan mag er geen adapter aangesloten zijn.__ 
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_45.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_46.png?raw=true" height="300px"/>
 
 __figuur 16a: Bovenaanzicht hoe de jumper is geplaatst. De jumper is over één pin geschoven, zodat deze de twee pinnen niet verbindt.__
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_46.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_48.png?raw=true" height="300px"/>
 
 __figuur 16b: Zijaanzicht hoe de jumper is geplaatst. Hier is duidelijk te zien dat deze de pinnen niet verbindt.__
 
 
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_47.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_49.png?raw=true" height="300px"/>
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_48.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_50.png?raw=true" height="300px"/>
