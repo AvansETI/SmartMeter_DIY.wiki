@@ -99,32 +99,46 @@ __figuur 10a: Plaatsing van de full color led.__
 __figuur 10b: Solderen van de full color led.__
 
 # Stap 11: Uitpakken minicomputer componenten
+Pak de componenten van de minicomputer nu voorzichtig uit. 
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_31.png?raw=true" height="300px"/>
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_32.png?raw=true" height="300px"/>
 
-__figuur 11: Het zakje met de componenten van de minicomputer (wees voorzichtig).__
+__figuur 11a: Het zakje met de componenten van de minicomputer (wees voorzichtig).__
 
-# Stap 12: Solderen 1000 Ohm weerstanden
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_33.png?raw=true" height="300px"/>
+
+__figuur 11b: Componenten die in het zakje van de minicomputer te vinden zijn.__
+
+# Stap 12: Solderen minicomputer header
+Pak de header die in de onderstaande figuur wordt aangegeven. Dit is de header met de korte pinnen. Soldeer deze header op de SmartMeter printplaat.
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_34.png?raw=true" height="300px"/>
 
-__figuur 12: __
-
-# Stap 13: Solderen 1000 Ohm weerstanden
+__figuur 12a: Header met de korte pinnen voor het plaatsen van de minicomputer.__
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_36.png?raw=true" height="300px"/>
 
-__figuur 13: __
+__figuur 12b: Solderen header op de printplaat.__
 
-# Stap 14: Solderen 1000 Ohm weerstanden
+# Stap 13: Solderen connectoren
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_38.png?raw=true" height="300px"/>
+
+__figuur 13: Solderen van de connectoren voor de kabel.__
+
+# Stap 14: Solderen van de header op de minicomputer
+
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_39.png?raw=true" height="300px"/>
+
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_40.png?raw=true" height="300px"/>
+
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_41.png?raw=true" height="300px"/>
 
 __figuur 14: __
 
 # Stap 15: Solderen 1000 Ohm weerstanden
 
-<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_40.png?raw=true" height="300px"/>
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_42.png?raw=true" height="300px"/>
 
 __figuur 15: __
