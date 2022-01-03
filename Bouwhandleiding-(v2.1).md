@@ -46,6 +46,7 @@ __figuur 2: Componenten uit het zakje.__
 
 # Stap 3: Controleer SmartMeter printplaat
 Bekijk de SmartMeter printplaat. Rechtsonder in de hoek kan je de versie vinden. Deze bouwhandleiding is geschreven voor de versie 2.1. Als je die terugvindt op de printplaat, dan zit je goed!
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_04.png?raw=true" height="300px"/>
 
 __figuur 3: SmartMeter printplaat.__
@@ -62,6 +63,7 @@ __figuur 5: Solderen van de 100Ohm weerstanden.__
 
 # Stap 6: Solderen diodes
 *Let op:* De diodes dienen met het zwarte streepje naar links gesoldeerd te worden. Kijk goed naar het plaatje. Andersom werken deze diodes niet! Het lijntje kan je ook terugvinden op de printplaat.
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_20.png?raw=true" height="300px"/>
 
 __figuur 6: Solderen van de twee diodes.__
@@ -73,18 +75,21 @@ __figuur 7: Solderen van de drukknop.__
 
 # Stap 8: Solderen transistoren.
 *Let op:* Zorg dat je de transistoren naar de juiste richting soldeert met de platte kant naar beneden. Kijk goed naar het plaatje. Op de printplaat kan je de vorm van de transistor ook zien.
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_24.png?raw=true" height="300px"/>
 
 __figuur 8: Solderen van de twee transistoren.__
 
 # Stap 9: Solderen pinnen van de jumper.
 *Let op:* Plaats de jumper nog niet op deze pinnen. Dat komt later aan bod. Misschien dat deze niet geplaatst hoeft te worden voor jouw meter.
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_26.png?raw=true" height="300px"/>
 
 __figuur 9: Soldeer de pinnen voor de jumper.__
 
 # Stap 10: Solderen full color led
 *Let op:* Kijk goed op welke manier de led geplaatst moet worden. De langste pin van deze led gaat in het tweede gaatje van boven.
+
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_28.png?raw=true" height="300px"/>
 
 __figuur 10a: Plaatsing van de full color led.__
@@ -93,11 +98,12 @@ __figuur 10a: Plaatsing van de full color led.__
 
 __figuur 10b: Solderen van de full color led.__
 
-# Stap 11: Solderen 1000 Ohm weerstanden
+# Stap 11: Uitpakken minicomputer componenten
 
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_31.png?raw=true" height="300px"/>
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_32.png?raw=true" height="300px"/>
 
-__figuur 11: __
+__figuur 11: Het zakje met de componenten van de minicomputer (wees voorzichtig).__
 
 # Stap 12: Solderen 1000 Ohm weerstanden
 
