@@ -156,7 +156,7 @@ __figuur 16a: Bovenaanzicht hoe de jumper is geplaatst. De jumper is over één 
 
 __figuur 16b: Zijaanzicht hoe de jumper is geplaatst. Hier is duidelijk te zien dat deze de pinnen niet verbindt.__
 
-# Klaar!
+# Stap 17: Klaar!
 Op dit moment ben je klaar en heb je de SmartMeter print zelf in elkaar gezet! De volgende stap is het aansluiten en in gebruik nemen van de SmartMeter.
 
 <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_49.png?raw=true" height="300px"/>
@@ -165,3 +165,11 @@ Op dit moment ben je klaar en heb je de SmartMeter print zelf in elkaar gezet! D
 
 __figuur 17: Zo ziet het totaal plaatje eruit!__
 
+# Stap 18: Aansluiten met micro-USB
+De eerste test! Je hebt vast wel een telefoonlader met micro-USB. Deze past op de minicomputer. Als je deze aansluit dan dient de led blauw te worden. Werkt ie niet? Loop dat de stappen nog eens na en controleer of je geen foutjes hebt gemaakt.
+
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_51.png?raw=true" height="300px"/>
+
+<img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_51.gif?raw=true" height="300px"/>
+
+__figuur 18: Dit is wat je zou moeten zien!__
