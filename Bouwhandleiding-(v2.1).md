@@ -34,7 +34,7 @@ __figuur 2: Componenten uit het zakje.__
 
 | Minicomputer  | Kabel | 100 Ohm weerstanden |
 | ------------- | ------------- | ------------- |
-| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="150px"/>
+| <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_05.png?raw=true" width="150px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_06.png?raw=true" width="300px"/>  | <img src="https://github.com/AvansETI/SmartMeter_DIY/blob/master/Documentation/bouwhandleiding/stap_07.png?raw=true" width="50px"/>
 
 
 # Stap 3: Controleer SmartMeter printplaat
