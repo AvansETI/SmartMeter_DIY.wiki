@@ -32,6 +32,8 @@ Wanneer je het zakje voorzichtig openmaakt, kom je de volgende componenten tegen
 
 __figuur 2: Componenten uit het zakje.__
 
+| First Header  | Second Header |
+| ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
