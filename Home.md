@@ -1,10 +1,10 @@
 # Welkom op de DIY Dutch Smart-Meter wiki !
 
-Bij het Expertisecentrum Technische Innovatie (ETI) van Avans Hogeschool te Breda is een goedkope en makkelijk in elkaar te zetten do-it-yourself (DIY) kit(je) ontwikkeld waarmee de slimme energiemeter thuis kan worden uitgelezen. Het kitje bestaat uit een printplaat, een minicomputer en wat losse elektronica componenten. Het in elkaar solderen, configureren en thuis aansluiten op de slimme meter is een eenvoudige klus.
+Bij het Lectoraat Smart Energy van het Center of Expertise MNEXT is een goedkope en makkelijk in elkaar te zetten do-it-yourself (DIY) kit(je) ontwikkeld waarmee de slimme energiemeter thuis kan worden uitgelezen. Het kitje bestaat uit een printplaat, een minicomputer en wat losse elektronica componenten. Het in elkaar solderen, configureren en thuis aansluiten op de slimme meter is een eenvoudige klus.
 
-Het doel van dit alles is informatie uit veel aangesloten slimme meters te verzamelen. Deze informatie kan dan worden gebruikt in onderzoek en onderwijs. **Alle verzamelde informatie is heel, heel moeilijk herleidbaar tot personen en/of locaties, hierover later meer**. Alle verzamelde informatie is openbaar.
+Het doel van dit alles is informatie uit veel aangesloten slimme meters te verzamelen. Deze informatie kan dan worden gebruikt in onderzoek en onderwijs. **Alle opgeslagen informatie is niet herleidbaar tot personen en/of locaties, hierover later meer**. Alle verzamelde informatie is openbaar.
 
-Avans Hogeschool en ETI nodigen iedereen uit om mee te doen in dit experiment. Voor de [bouwhandleiding](https://github.com/AvansETI/SmartMeter_DIY/wiki/3.-Bouwhandleiding-(v2.1)) klik [hier](https://github.com/AvansETI/SmartMeter_DIY/wiki/3.-Bouwhandleiding-(v2.1)).
+Avans Hogeschool en het lectoraat Smart Energy nodigen iedereen uit om mee te doen in dit experiment. Voor de [bouwhandleiding](https://github.com/AvansETI/SmartMeter_DIY/wiki/3.-Bouwhandleiding-(v2.1)) klik [hier](https://github.com/AvansETI/SmartMeter_DIY/wiki/3.-Bouwhandleiding-(v2.1)).
 
 ## Hoe werkt het?
 
