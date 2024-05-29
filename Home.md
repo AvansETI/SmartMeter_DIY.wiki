@@ -16,7 +16,7 @@ De informatie uit de P1 poort bevat informatie over het elektriciteit- en (meest
 
 ## Welke informatie wordt verzonden
 
-Elke minicomputer heeft een uniek nummer (Avans noemt dit _signature_), Avans kan en wil dit nummer niet (vooraf) weten! De informatie uit jouw slimme meter is van jou maar door deze te delen kunnen studenten aan slimme toepassingen werken. De informatie uit de slimme meter wordt samengevoegd met het unieke nummer en verstuurd naar de Avans database. De verzonden informatie ziet er als volgt uit:
+Elke minicomputer heeft een unieke code (Avans noemt dit _signature_), Avans kan en wil deze code niet weten! Met behulp van deze code kun je je eigen gegevens opvragen, iemand die deze code kan herleiden naar jou als persoon kan dus jouw gegevens opvragen en hier informatie uit afleiden waardoor je privacy mogelijk in gevaar komt. De informatie uit jouw slimme meter is van jou maar door deze te delen kunnen studenten en onderzoekers aan slimme toepassingen werken. De informatie uit de slimme meter wordt samengevoegd met het unieke nummer en verstuurd naar de Avans database. De verzonden informatie ziet er als volgt uit:
 
 `{`
 	`"datagram": {`
@@ -32,3 +32,4 @@ Elke minicomputer heeft een uniek nummer (Avans noemt dit _signature_), Avans ka
 		`}`
 	`}`
 `}`
+
